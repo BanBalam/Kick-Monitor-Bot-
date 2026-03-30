@@ -1,0 +1,46 @@
+{
+  "_comment": "Rename this file to messages.json. Customize with your own emotes and comments. This file is gitignored — your personal messages stay private.",
+
+  "emotes": {
+    "_comment": "Use Kick emote format: [emote:ID:EmoteName]. Find IDs in Kick chat by typing an emote.",
+    "funny":   ["[emote:37226:KEKW]"],
+    "hype":    ["[emote:4148074:HYPERCLAP]"],
+    "chill":   ["[emote:4148128:mericCat]"],
+    "neutral": ["[emote:37226:KEKW]", "[emote:4148128:mericCat]", "[emote:4148074:HYPERCLAP]", "[emote:1730760:emojiCrave]"]
+  },
+
+  "comments": {
+    "_comment": "Write comments as a real viewer would. Short, natural, no patterns.",
+    "funny":  [
+      "lmao",
+      "no way",
+      "hahaha bro",
+      "I'm dead"
+    ],
+    "hype":   [
+      "let's go!!",
+      "goat",
+      "nice",
+      "insane"
+    ],
+    "chill":  [
+      "good stream",
+      "enjoying this",
+      "solid content",
+      "good vibes"
+    ],
+    "random": [
+      "how's chat?",
+      "great content",
+      "keep it up",
+      "love the stream"
+    ]
+  },
+
+  "vibe_keywords": {
+    "_comment": "Words that trigger each vibe. The bot reads recent chat to decide which pool to use.",
+    "funny": ["lol", "lmao", "haha", "kekw", "dead", "💀"],
+    "hype":  ["goat", "insane", "lets go", "wow", "poggers", "hype"],
+    "chill": ["nice", "good", "solid", "chill", "relaxing"]
+  }
+}

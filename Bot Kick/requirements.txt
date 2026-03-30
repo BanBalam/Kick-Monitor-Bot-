@@ -1,0 +1,13 @@
+# HTTP con TLS fingerprint Chrome (evita bloqueo 403 de Cloudflare)
+curl-cffi>=0.7.0
+
+# Peticiones HTTP estándar
+requests>=2.31.0
+
+# Notificaciones nativas de Windows
+win10toast>=0.9
+plyer>=2.1.0
+pywin32>=306
+
+# WebSocket (lectura de chat via Pusher)
+websocket-client>=1.7.0

@@ -1,0 +1,26 @@
+{
+  "_comment": "Rename this file to config.json. It will be stored in AppData automatically on first run.",
+  "channel": "YOUR_CHANNEL_NAME",
+  "check_interval_seconds": 60,
+  "open_browser": true,
+  "browser": "default",
+  "stream_url": "https://kick.com/{channel}",
+  "chat": {
+    "enabled": false,
+    "token": "YOUR_KICK_TOKEN_HERE",
+    "messages_file": "messages.json",
+    "emote_interval_seconds": 30,
+    "comment_interval_min": 45,
+    "comment_interval_max": 60
+  },
+  "notifications": {
+    "title": "Stream is Live!",
+    "body_template": "{channel} is now live on Kick!",
+    "duration": 10
+  },
+  "retry": {
+    "max_retries": 5,
+    "base_delay": 10,
+    "max_delay": 300
+  }
+}
